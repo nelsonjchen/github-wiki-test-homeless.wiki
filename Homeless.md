@@ -1,0 +1,1 @@
+This wiki has no home. Please don't adopt it.
